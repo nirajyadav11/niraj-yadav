@@ -1,0 +1,6 @@
+{
+  "name": "ScholarsHQ",
+  "description": "School management app for students, teachers, classes, attendance, grades, fee tracking, and campus announcements.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

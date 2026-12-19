@@ -1,0 +1,29 @@
+<resources>
+    <string name="app_name">ScholarsHQ</string>
+    <string name="nav_home">Home</string>
+    <string name="nav_directory">Directory</string>
+    <string name="nav_attendance">Attendance</string>
+    <string name="nav_grades">Grades</string>
+    <string name="nav_ops">Ops</string>
+
+    <string name="local_storage_notice">Stored locally on this device</string>
+    <string name="cd_campus_banner">Sunlit school campus courtyard illustration</string>
+    <string name="cd_library_empty">Sunlit school desk with books and compass illustration</string>
+    <string name="cd_back">Navigate back</string>
+    <string name="cd_search">Search records</string>
+    <string name="cd_clear_search">Clear search</string>
+    <string name="cd_add_record">Add new record</string>
+    <string name="cd_edit">Edit</string>
+    <string name="cd_delete">Delete</string>
+    <string name="cd_pin">Toggle pin</string>
+    <string name="cd_previous_day">Previous day</string>
+    <string name="cd_next_day">Next day</string>
+
+    <string name="action_cancel">Cancel</string>
+    <string name="action_save">Save</string>
+    <string name="action_delete">Delete</string>
+    <string name="action_reset">Reset</string>
+    <string name="action_mark_all_present">All Present</string>
+    <string name="action_mark_paid">Mark Paid</string>
+    <string name="action_take_roll">Take Roll</string>
+</resources>
